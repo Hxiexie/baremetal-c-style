@@ -1,0 +1,32 @@
+# Keil µVision local state and build output
+**/Objects/
+**/Listings/
+**/DebugConfig/
+*.uvguix.*
+*.uvgui.*
+*.uvoptx
+*.uvopt
+*.uvprojx.bak
+*.scvd
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.o
+*.obj
+*.d
+*.lst
+*.crf
+*.dep
+*.log
+
+# Local caches
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env

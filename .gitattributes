@@ -1,2 +1,12 @@
-# Auto detect text files and perform LF normalization
 * text=auto
+*.md text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
+*.yaml text eol=lf
+*.uvprojx text eol=crlf
+*.c text eol=crlf
+*.h text eol=crlf
+*.s text eol=crlf
+*.pdf binary
+**/Library/** -text linguist-vendored
+**/Start/** -text linguist-vendored
